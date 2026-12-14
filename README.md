@@ -21,11 +21,20 @@ Estudo Engenharia de Software e aprendo construindo projetos práticos, principa
 
 ## Tecnologias
 
-**Linguagens:** Java · C · Python (estudando)  
-**Redes:** Cisco Packet Tracer · VLANs · EtherChannel · DHCP  
-**Segurança:** Kali Linux · Nmap · Medusa · VirtualBox  
-**Sistemas:** Linux (Ubuntu · Kali)  
-**Ferramentas:** Git · GitHub · Eclipse · VS Code
+![Java](https://img.shields.io/badge/Java-484f58?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-484f58?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python%20(estudando)-484f58?style=flat-square&logo=python&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-484f58?style=flat-square&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-484f58?style=flat-square&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-484f58?style=flat-square&logo=ubuntu&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-484f58?style=flat-square&logo=kalilinux&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-484f58?style=flat-square&logo=virtualbox&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-484f58?style=flat-square)
+![Medusa](https://img.shields.io/badge/Medusa-484f58?style=flat-square)
+![Git](https://img.shields.io/badge/Git-484f58?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-484f58?style=flat-square&logo=github&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-484f58?style=flat-square&logo=eclipseide&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-484f58?style=flat-square)
 
 ## Projetos em destaque
 
