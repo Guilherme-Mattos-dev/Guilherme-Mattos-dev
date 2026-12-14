@@ -15,41 +15,43 @@
 
 ## Sobre mim
 
-Estudo Engenharia de Software (2º semestre) e já tenho as áreas que quero seguir, mas estou aberto a conhecer outras. Aprendo construindo projetos práticos e busco um estágio para ganhar experiência real e fazer networking.
+Estudo Engenharia de Software e aprendo construindo projetos práticos, principalmente em redes, cibersegurança e Java. Busco um estágio para ganhar experiência real e fazer networking.
 
 **Idiomas:** Português (nativo) · Inglês (básico)
 
-## Áreas de foco
-
-- **Engenharia de IA:** planejando, começando por Python
-- **Redes:** Cisco, VLANs, roteamento e DHCP
-- **Back-end:** Java e orientação a objetos
-- **Cibersegurança:** estudando
-- **Banco de dados:** estudando
-
 ## Tecnologias
 
-![C](https://img.shields.io/badge/C-484f58?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-484f58?style=flat-square&logo=openjdk&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-484f58?style=flat-square&logo=cisco&logoColor=white)
-![Git](https://img.shields.io/badge/Git-484f58?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-484f58?style=flat-square&logo=github&logoColor=white)
+**Linguagens:** Java · C · Python (estudando)  
+**Redes:** Cisco Packet Tracer · VLANs · EtherChannel · DHCP  
+**Segurança:** Kali Linux · Nmap · Medusa · VirtualBox  
+**Sistemas:** Linux (Ubuntu · Kali)  
+**Ferramentas:** Git · GitHub · Eclipse · VS Code
 
-## Cursos
-
-- **Cibersegurança: do Zero à Prática** (Santander, via DIO): em andamento
-
-## Projetos
+## Projetos em destaque
 
 | Projeto | Descrição |
 | --- | --- |
-| [Rede Corporativa](https://github.com/Guilherme-Mattos-dev/Rede-Corporativa-de-Alta-Disponibilidade-Projeto-Pratico-em-Cisco-Packet-Tracer) | Rede para empresa fictícia com 4 VLANs, 2 core switches Layer 3, EtherChannel e DHCP Relay. *Cisco Packet Tracer* |
-| [Laboratórios de Redes](https://github.com/Guilherme-Mattos-dev/packet-tracer-labs) | Série de laboratórios no Cisco Packet Tracer, cada um com arquivo `.pkt`, prints e relatório. Em andamento. *Cisco Packet Tracer* |
-| [Simulador de Caixa Eletrônico](https://github.com/Guilherme-Mattos-dev/Simulador-Caixa-Eletronico-JAVA) | ATM no console com PIN, saldo, depósito, saque e tratamento de exceções. *Java* |
-| [Atividades em C](https://github.com/Guilherme-Mattos-dev/Atividades-introdutorias-em-C) | Exercícios de lógica e fundamentos de programação. *C* |
+| [Rede Corporativa](https://github.com/Guilherme-Mattos-dev/rede-corporativa-cisco-packet-tracer) | 4 VLANs, roteamento entre VLANs, EtherChannel e DHCP Relay |
+| [Força Bruta com Medusa](https://github.com/Guilherme-Mattos-dev/lab-ataque-forca-bruta-medusa) | Laboratório isolado com Kali Linux, com mitigações |
+| [Gestão Acadêmica](https://github.com/Guilherme-Mattos-dev/Gestao_Academica_Java) | Java Swing com MVC, em grupo |
+
+## Outros projetos
+
+| Projeto | Descrição |
+| --- | --- |
+| [GuardAI](https://github.com/Guilherme-Mattos-dev/guardai-ciberseguranca-e-analise-de-vulnerabilidades) | Agente de IA como mentor de segurança defensiva |
+| [Laboratórios de Redes](https://github.com/Guilherme-Mattos-dev/packet-tracer-labs) | Série documentada no Packet Tracer (em andamento) |
+| [Caixa Eletrônico](https://github.com/Guilherme-Mattos-dev/Simulador-Caixa-Eletronico-JAVA) | Aplicação de console em Java, em grupo |
+| [Estudo de Keylogger](https://github.com/Guilherme-Mattos-dev/LAB_Malware_Keylogger) | Análise da ameaça e formas de defesa |
+| [Estudo de Ransomware](https://github.com/Guilherme-Mattos-dev/LAB_Malware_Captura_de_dados) | Simulação em ambiente controlado e prevenção |
+| [Atividades em C](https://github.com/Guilherme-Mattos-dev/Atividades-introdutorias-em-C) | Lógica e fundamentos de programação |
+
+## Certificações
+
+- [Santander: Cibersegurança do Zero à Prática](https://hermes.dio.me/certificates/X7JPTGPF.pdf) (DIO, 37h, 2026)
 
 ## Próximos passos
 
-- Concluir o curso de Cibersegurança
 - Aprofundar em Java
-- Fazer o curso de Python da Meta
+- Fazer o curso de Python
+- Fazer o curso de Banco de Dados
